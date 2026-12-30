@@ -1,0 +1,341 @@
+\documentclass[reprint,amsmath,amssymb,aps,twoside]{revtex4-2} % for editor use only
+
+% For initial submission use these lines
+%\documentclass[amsmath,amssymb,aps,endfloats,linenumbers]{revtex4-2}
+
+
+
+% DO NOT CHANGE THINGS BELOW HERE
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{dcolumn}
+\usepackage{bm}
+\usepackage{siunitx}
+%\usepackage{tikz,pgfplots}
+\sisetup{separate-uncertainty=true, multi-part-units=single}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\usepackage{cleveref}
+\crefname{equation}{}{}
+\crefname{figure}{Fig.}{Figs.}
+\crefname{table}{Table}{Tables}
+\usepackage{svg}
+\svgpath{{./figures}}
+\makeatletter
+\def\blfootnote{\xdef\@thefnmark{}\@footnotetext}
+\makeatother
+
+
+
+
+% set PDF metadata
+% AUTHORS EDIT THIS PART
+\hypersetup{%
+pdftitle={Motion out a Cannon}, % full title here
+pdfauthor={Mason Silecchia, Louis Zucaro, Joshua Bumshteyn}, % full author list here
+}
+
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[RE,RO]{J S\&E \textbf{3}, xx--xx (2027)} % FOR EDITOR ONLY
+\fancyhead[LO]{Silecchia \emph{et al}} % if many authors
+\fancyhead[LE]{Testing Galileo's law of complementary angles in relation to projectile motion} % full or short title depending on what fits
+\fancyfoot[C]{\thepage}
+\fancypagestyle{mytitlepage}{
+\fancyhf{}
+\fancyhead[C]{Journal of Science \& Engineering \textbf{3}, xx--xx (2027)} % FOR EDITOR ONLY
+\fancyfoot[C]{\thepage}
+\fancyfoot[L]{\scriptsize\copyright\ 2027 J S\&E \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC-BY-NC 4.0}}
+}
+
+
+\begin{document}
+%\setcounter{page}{67} % FOR EDITOR USE ONLY
+%\linenumbers % FOR EDITOR USE ONLY
+
+% AUTHORS EDIT THIS PART
+\title{Testing Galileo's law of complementary angles in relation to projectile motion}
+\author{Mason Silecchia}
+\author{Louis Zucaro}
+\author{Josh Bumshyten}
+\email[Contact author: ]{428msilecchia@frhsd.com} % use FRHSD address
+% For S&E authors
+\affiliation{Science \& Engineering Magnet Program, \href{https://manalapan.frhsd.com/}{Manalapan High School}, Englishtown, NJ 07726 USA}
+%\date{\today}
+\received{17 September 2026} % FOR EDITOR USE ONLY
+%\revised[revised~]{13 May 2026} % FOR EDITOR USE ONLY
+\accepted[accepted~]{17 September 2026} % FOR EDITOR USE ONLY
+\published[published~]{9 Oct 2026} % FOR EDITOR USE ONLY
+
+
+
+% AUTHORS PUT YOUR MANUSCRIPT IN BELOW HERE
+\begin{abstract}
+The purpose of this experiment was to investigate how launch angle can predict the horizontal distance traveled by a cannon ball. The ball was fired from many different launch angles from 0-90 ° and the distance the ball traveled horizontally was measured and stored in a data table. These results were then interpreted in the context of Galileo's Law of Complementary Angles, being compared to the expected values (the expected values being Galileo's findings in his original experiment that was conducted in 1638). Overall, our experiment and testing confirms Galileo's findings that using complementary angles (ex. 30°and 60°) as launch angles in different tests would result in similar landing points when a ball is shot at those angles respectively.
+
+%\vspace{1em} % Add space before DOI
+%\noindent DOI: \href{https://doi.org/10.64804/xxxxxx}{10.64808/xxxxxx}
+\end{abstract}
+
+% For revtex format this will not print on the article page but will be used in setting 
+% the journal metadata so include keywords. Lowercase unless they are acronyms or proper nouns
+% and pick keywords that will actually help people find your work properly. 
+\keywords{kinematics, pop, time series}
+
+\maketitle\thispagestyle{mytitlepage}
+\blfootnote{\\\emph{Published by the Journal of Science \& Engineering under the terms of the \href{https://creativecommons.org/licenses/by-nc/4.0/}{Creative Commons Attribution-NonCommercial 4.0 International} license. Further distribution of this work must maintain attribution to the author(s) and the published article's title, journal citation, and DOI.}}
+
+%The current column width is \the\columnwidth
+
+
+
+
+
+
+
+
+\section{Introduction}
+
+    We were tasked to act as Renaissance physicists trying to come up with a theory to predict where a cannonball would land, with a steel ball as the "cannonball" and a steel ball launcher as the "cannon". Our hypothesis tested the statement  "If a ball is shot at an angle, then the landing point of that ball would be the same if it were shot at its complementary angle".  With our experiment set up, we began our first tests. During those, we decided to conduct a second set of tests that involved testing the hypothesis "If the cannon is mounted closer to the ground, then the experimental results will be closer to the expected results". The equations we used involved treating the 45 degree angle as a "reflection point". The basis of our theory involved the equation below. x(theta) is the function that represents the landing point of the ball using the launch angle as input. 
+    \begin{equation}
+    x(theta)=x(90-theta) 
+    \end{equation}
+    \begin{equation}
+       0<=theta<=90
+    \end{equation}
+    
+
+Then we analyzed our results in order to determine how closely the data supported the theory that we created. We did this by calculating the mean, sample variance, standard deviation, standard error, and percent uncertainty for both heights at each angle. These calculations allowed us to evaluate the consistency of our measurements and identify any possible sources of error. By comparing the results from the two launch heights, we aimed to determine if there are any drawbacks to our original theory and to better understand how the launch angle of the cannon affects the horizontal distance of the projectile.  
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+\section{Methods and materials}
+Throughout our experiment, we used a list of several materials, such as 16 mm radius stainless steel balls bought from Amazon, a PASCO ME-6825 Mini Launcher bought from Amazon, two wooden meter sticks, a plastic see-through protractor used to change the angle of the cannon, a metal clamp to hold the cannon platform in place, one school desk that is 0.77 m in height and one desk that is 0.72 m in height, a 12-inch adjustable metal wrench, screws, and a metal base that holds the cannon during launch.
+
+We first set up our 0.77 m tall desk and made sure it was level with the ground. We then took the metal base and placed it on the desk. A metal clamp was tightened between the table and the metal base to hold it down. The cannon was tightened to the metal wall of the base right off the edge of the desk. A screw was attached to the wall on the side of the metal platform on the desk, and the cannon was attached on the other side.  Two meter-sticks were set up at the foot of the desk, right under the front tip of the cannon, to easily measure the distance that the ball traveled when it was shot out of the cannon.
+
+   An experimenter would analyze the landing point of the ball, carefully watching the experiment process. The ball was shot at each angle three times, using a string at the one tick setting, so an average could be taken to account for experimental variability. The average landing points were then compared to the landing points of their complement angles. 
+
+ We tested our alternative hypothesis by measuring the horizontal distance the ball travels when the distance from the ground is less. This was done by putting a 0.72 m tall table on the side of the 0.77 m table that the cannon was facing so that the height of the cannon was  0.05 m from the tabletop. When the table was set up correctly, we repeated everything exactly as before for each angle and measured the horizontal distance traveled by the ball.
+
+ We used the mean equation of the trials to analyze our data:
+ \begin {equation}
+ (Trial 1 + Trial 2 + Trial 3)/3
+ \end {equation}
+
+
+
+
+
+
+
+
+\section{Results}
+The results of the projectile motion experiment showed that the horizontal distance traveled by the ball  depended on both the launch angle and the initial launch height. Three trials were conducted at each launch angle, ranging from 0° to 90°  in increments of 7.5° (Table 1 and 3). The mean horizontal distance was calculated for each angle, along with the sample variance, standard deviation, standard error, and percent uncertainty(Fig 2 and 4). These measurements were used to compare the results between the two launch heights of 0.77 m and 0.05 m.
+
+At a launch height of 0.77 m(without the other desk), the greatest mean horizontal distance was 1.1767 m, recorded at a launch angle of 30°. The mean distance increased from 1.0233 m at 0° to 1.1767 m at 30° and then generally decreased as the launch angle increased. While at 45°, the mean horizontal distance was 1.0267 m. As the angle approached 90°, the horizontal distance decreased significantly, reaching a mean of 0.0033 m at 90°. Overall, the results showed that launch angles in the middle of 0 and 90 produced greater horizontal distances than angles closer to vertical.
+
+At a launch height of 0.05 m(with the other desk), the greatest mean horizontal distances were 0.6233 m at both 37.5° and 45°. At 0° the mean distance increased from 0.1833 m to 0.6233 m before decreasing as the launch angle approached 90°. At 60°, the mean distance was 0.4267 m, and at 82.5°, it decreased to 0.1167 m. At 90°, the measured horizontal distance was 0.0000 m. Compared with the higher launch height, the lower launch height generally produced smaller horizontal distances, but the angle the cannon was fired at still affected the distance greatly.
+
+Looking at our data, we noticed that the variation between repeated trials was generally little. At the 0.77 m launch height, most percentage uncertainty values were below 4\%, except for the 75° and 90° trials. The 75° trial had a percentage uncertainty of 7.37\%, while the 90° trial had a much larger percentage uncertainty of 173.21\%. This unusually high value was because the mean distance was extremely close to zero, making the percent uncertainty very large.
+
+At the 0.05 m launch height, most percentage uncertainty values were also relatively low. The 30° and 45° trials had percentage uncertainties of 0.96\% and 0.93\%, respectively, indicating high consistency between their repeated measurements. However, the 0° trial had a percentage uncertainty of 15.75\%, and the 75° trial had a percentage uncertainty of 10.58\%. These results indicated greater relative variation at those angles compared to the other trials. At 90°, the mean distance and standard deviation were both zero, so the percentage uncertainty was recorded as 0.00\% . However, this value does not demonstrate the same type of measurements that are created by nonzero means.
+
+Comparing the two launch heights revealed that the angle producing the greatest horizontal distance was different for each setup. The maximum mean distance occurred at 30° for the 0.77 m launch height, while the maximum occurred at both 37.5° and 45° for the 0.05 m launch height. In addition, the mean distance at 45° was 1.0267 m for the higher launch height and 0.6233 m for the lower launch height. These results demonstrated that the launch height does affect the horizontal distance the ball travels and that the angle associated with the greatest measured distance was not the same for both heights.
+
+Finally, we put Galileo's law to the test, 30° and 60° are complementary angles, so we will use them as our example. At the 0.77 m launch height the mean distances at these angles were 1.1767 m and 0.9700 m, respectively. At the 0.05 m launch height, the mean distances were 0.6033 m and 0.4267 m. Therefore, the experimental results did not show equal horizontal distances at these two angles. The measured data showed that the equation that we used before didn't match up to our actual results.
+
+
+
+Figure 1 shows a graph of the range as a function for the degrees, when launched 0.77 meters above the ground. 
+Figure 2 shows the graph of range as a function of degrees when launched 0.05 meters above the ground.
+Table 2 is a table of the mean, variance, standard deviation, standard error, and percent uncertainty at a launch height of 0.77m. 
+Table 4 is a table of the mean, variance, standard deviation, standard error, and percent uncertainty at a launch height of 0.05m.
+ 
+%\begin{figure}
+%\begin{center}
+%Image file would go here 
+% \includegraphics{figures/fig1.png}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{figures/Screenshot 2026-10-08 10.40.05 AM.png}
+    \caption{}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{figures/Screenshot 2026-10-08 10.13.05 AM.png}
+    \caption{}
+    \label{fig:placeholder}
+\end{figure}
+% \includesvg{figures/fig2.svg}
+%\end{center}
+%\caption
+%\label{fig:foo}
+%\end{figure}
+
+
+
+\begin{table}[h]
+    \centering
+    \caption{Raw Data for 0.77m}
+    \label{tab:placeholder_labe}
+    \begin{tabular}{r|r|r|r}
+        \multicolumn{1}{l|}{Degree} &
+        \multicolumn{1}{l|}{Trial 1} &
+        \multicolumn{1}{l|}{Trial 2} &
+        \multicolumn{1}{l}{Trial 3} \\ \hline
+        0    & 1    & 1.03 & 1.04 \\ \hline
+        7.5  & 1.11 & 1.1  & 1.09 \\ \hline
+        15   & 1.16 & 1.15 & 1.12 \\ \hline
+        22.5 & 1.16 & 1.08 & 1.13 \\ \hline
+        30   & 1.2  & 1.16 & 1.17 \\ \hline
+        37.5 & 1.17 & 1.17 & 1.11 \\ \hline
+        45   & 1.05 & 1.02 & 1.01 \\ \hline
+        52.5 & 1    & 1.01 & 0.98 \\ \hline
+        60   & 0.96 & 0.95 & 1    \\ \hline
+        67.5 & 0.71 & 0.7  & 0.68 \\ \hline
+        75   & 0.51 & 0.48 & 0.44 \\ \hline
+        82.5 & 0.3  & 0.29 & 0.29 \\ \hline
+        90   & 0    & 0.01 & 0    \\ \hline
+    \end{tabular}
+\end{table}
+ \begin{table}[h]
+    \centering
+    \caption{0.77m calculations}
+    \label{tab:placeholder_label}
+    \begin{tabular}{rrrrrr}
+        \hline
+        \multicolumn{6}{c}{Drop Height of 0.77\,m} \\
+        \hline
+        \textbf{Degree} &
+        \shortstack{\textbf{Mean}\\\textbf{(m)}} &
+        \shortstack{\textbf{Variance}\\\textbf{(m$^2$)}} &
+        \textbf{Std Dev (m)} &
+        \shortstack{\textbf{Std Error}\\\textbf{(m)}} &
+        \shortstack{\textbf{\%}\\\textbf{Uncertainty}} \\
+        \hline
+        0    & 1.0233 & 0.000433 & 0.0208 & 0.012  & 2.03\%   \\
+        7.5  & 1.1    & 0.0001   & 0.01   & 0.0058 & 0.91\%   \\
+        15   & 1.1433 & 0.000433 & 0.0208 & 0.012  & 1.82\%   \\
+        22.5 & 1.1233 & 0.001633 & 0.0404 & 0.0233 & 3.60\%   \\
+        30   & 1.1767 & 0.000433 & 0.0208 & 0.012  & 1.77\%   \\
+        37.5 & 1.15   & 0.0012   & 0.0346 & 0.02   & 3.01\%   \\
+        45   & 1.0267 & 0.000433 & 0.0208 & 0.012  & 2.03\%   \\
+        52.5 & 0.9967 & 0.000233 & 0.0153 & 0.0088 & 1.53\%   \\
+        60   & 0.97   & 0.0007   & 0.0265 & 0.0153 & 2.73\%   \\
+        67.5 & 0.6967 & 0.000233 & 0.0153 & 0.0088 & 2.19\%   \\
+        75   & 0.4767 & 0.001233 & 0.0351 & 0.0203 & 7.37\%   \\
+        82.5 & 0.2933 & 0.000033 & 0.0058 & 0.0033 & 1.97\%   \\
+        90   & 0.0033 & 0.000033 & 0.0058 & 0.0033 & 173.21\% \\
+        \hline
+    \end{tabular}
+\end{table}
+\begin{table}[h]
+    \centering
+    \caption{0.05m Raw data}
+    \label{tab:placeholder_label}
+    \begin{tabular}{|r|r|r|r|}
+        \hline
+        \multicolumn{1}{|l|}{Degree} &
+        \multicolumn{1}{l|}{Trial 1} &
+        \multicolumn{1}{l|}{Trial 2} &
+        \multicolumn{1}{l|}{Trial 3} \\ \hline
+        0    & 0.2  & 0.15 & 0.2  \\ \hline
+        7.5  & 0.39 & 0.41 & 0.4  \\ \hline
+        15   & 0.52 & 0.58 & 0.54 \\ \hline
+        22.5 & 0.57 & 0.58 & 0.59 \\ \hline
+        30   & 0.6  & 0.6  & 0.61 \\ \hline
+        37.5 & 0.6  & 0.65 & 0.62 \\ \hline
+        45   & 0.62 & 0.63 & 0.62 \\ \hline
+        52.5 & 0.53 & 0.51 & 0.55 \\ \hline
+        60   & 0.42 & 0.41 & 0.45 \\ \hline
+        67.5 & 0.37 & 0.38 & 0.36 \\ \hline
+        75   & 0.28 & 0.24 & 0.23 \\ \hline
+        82.5 & 0.12 & 0.11 & 0.12 \\ \hline
+        90   & 0    & 0    & 0    \\ \hline
+    \end{tabular}
+\end{table}
+ \begin{table}[h]
+    \centering
+    \caption{0.05m Calculations}
+    \label{tab:placeholder_label}
+    \begin{tabular}{rrrrrr}
+        \hline
+        \multicolumn{6}{l}{Drop Height of 0.05 m} \\
+        \hline
+        \textbf{Degree} &
+        \shortstack{\textbf{Mean}\\\textbf{(m)}} &
+        \shortstack{\textbf{Variance}\\\textbf{(\(\mathrm{m}^2\))}} &
+        \textbf{Std Dev (m)} &
+        \shortstack{\textbf{Std Error}\\\textbf{(m)}} &
+        \shortstack{\textbf{\%}\\\textbf{Uncertainty}} \\
+        \hline
+        0    & 0.1833 & 0.000833 & 0.0289 & 0.0167 & 15.75\% \\
+        7.5  & 0.4    & 0.0001   & 0.01   & 0.0058 & 2.50\%  \\
+        15   & 0.5467 & 0.000933 & 0.0306 & 0.0176 & 5.59\%  \\
+        22.5 & 0.58   & 0.0001   & 0.01   & 0.0058 & 1.72\%  \\
+        30   & 0.6033 & 0.000033 & 0.0058 & 0.0033 & 0.96\%  \\
+        37.5 & 0.6233 & 0.000633 & 0.0252 & 0.0145 & 4.04\%  \\
+        45   & 0.6233 & 0.000033 & 0.0058 & 0.0033 & 0.93\%  \\
+        52.5 & 0.53   & 0.0004   & 0.02   & 0.0115 & 3.77\%  \\
+        60   & 0.4267 & 0.000433 & 0.0208 & 0.012  & 4.88\%  \\
+        67.5 & 0.37   & 0.0001   & 0.01   & 0.0058 & 2.70\%  \\
+        75   & 0.25   & 0.0007   & 0.0265 & 0.0153 & 10.58\% \\
+        82.5 & 0.1167 & 0.000033 & 0.0058 & 0.0033 & 4.95\%  \\
+        90   & 0      & 0        & 0      & 0      & 0.00\%  \\
+        \hline
+    \end{tabular}
+\end{table}   
+
+
+
+
+
+
+
+
+\section{Discussion}
+	
+Before coming into this experiment, we had a baseline idea that we could most likely use Galileo's Law of Complementary Angles to predict the landing point of the ball. Though we were correct in our hypothesis, which stated "If a ball is shot at an angle, then the landing point of that ball would be the same if it were shot at its complementary angle", we observed that there are actually more variables involved in this process than we believed. During our first trials, we noticed that the actual distance for the distance traveled was significantly smaller than what was expected. After thinking about why, we realized that the height of the base of the cannon from the ground could most likely be affecting our results. Curious, we decided to create an alternative hypothesis: "If the cannon is mounted closer to the ground, then the experimental results will be closer to the expected results". We conducted another series of trials, but this time with the height of the base of the cannon adjusted to be much shorter. After our series of both trials, we gathered the data below. We found that you can use geometry to predict the landing point of the ball, but ONLY when the base of the cannon is the line of the x axis, shooting the ball at the 0.77 m height actually gave the ball a “negative vertical distance” to travel if we were able to graph horizontal distance vs vertical distance traveled. Since we are treating x as the angle and y as horizontal distance traveled, the height of the cannon may make the data and theory look wrong. Testing our alternative hypothesis at the shorter height of 0.05m  proved that Galileo's theory is right, you just have to take into account the height of the cannon when predicting your trajectory. To explain further, if we were able to graph vertical distance traveled, we would most likely find that 60 ° is the best height for a target that’s higher up. Our data not matching up brought may be due to the length of the bore of the cannon, which we may explore in a future experiment. Human error may also explain our data not matching up, as a human could have stated that the landing point was different than the actual landing point, or the angle could have been not exact when changing the angle.  Overall, this experiment encouraged us to think about extraneous variable and taught us how we can make our results more accurate when taking them into effect.
+
+
+
+
+
+
+
+
+
+\section{Acknowledgements}
+MS wrote the Materials and Methods, abstract, and the acknowledgments. JB wrote the results and helped with the Materials and Methods. LZ wrote the introduction and the discussion. MS and JB also worked on making the tables and graphs.
+
+
+
+
+
+
+
+
+
+% References
+\bibliography{example.bib}
+%References
+%Galilei, G. Dialogues Concerning Two New Sciences (1638).
+%Galileo Galilei, The Two New Sciences of Galileo,English translation 1914, page 274-278,  https://archive.org/details/dialoguesconcern00galiuoft/page/274/mode/2up
+
+
+\end{document}
