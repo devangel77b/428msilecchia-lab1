@@ -72,7 +72,7 @@ pdfauthor={Mason Silecchia, Louis Zucaro, Joshua Bumshteyn}, % full author list 
 
 % AUTHORS PUT YOUR MANUSCRIPT IN BELOW HERE
 \begin{abstract}
-The purpose of this experiment was to investigate how launch angle can predict the horizontal distance traveled by a cannon ball. The ball was fired from many different launch angles from \qtyrange{0}{90}{\degree} and the distance the ball traveled horizontally was measured and stored in a data table. These results were then interpreted in the context of Galileo's Law of Complementary Angles, being compared to the expected values (the expected values being Galileo's findings in his original experiment that was conducted in 1638). Overall, our experiment and testing confirms Galileo's findings that using complementary angles (e.g. \ang{30} and \ang{60}) as launch angles in different tests would result in similar landing points when a ball is shot at those angles respectively.
+The purpose of this experiment was to investigate how launch angle can predict the horizontal distance traveled by a cannon ball. The ball was fired from many different launch angles from \qtyrange{0}{90}{\degree} and the distance the ball traveled horizontally was measured and stored in a data table. These results were then interpreted in the context of Galileo's Law of Complementary Angles, being compared to the expected values (the expected values being Galileo's findings in his original experiment that was conducted in 1638) \cite{galilei1638discorsi}. Overall, our experiment and testing confirms Galileo's findings that using complementary angles (e.g. \ang{30} and \ang{60}) as launch angles in different tests would result in similar landing points when a ball is shot at those angles respectively.
 
 %\vspace{1em} % Add space before DOI
 %\noindent DOI: \href{https://doi.org/10.64804/xxxxxx}{10.64808/xxxxxx}
@@ -96,7 +96,7 @@ The purpose of this experiment was to investigate how launch angle can predict t
 
 
 \section{Introduction}
-We were tasked to act as Renaissance physicists trying to come up with a theory to predict where a cannonball would land, with a steel ball as the cannonball and a steel ball launcher as the cannon. Our hypothesis tested the statement ``If a ball is shot at an angle, then the landing point of that ball would be the same if it were shot at its complementary angle''.  With our experiment set up, we began our first tests. During those, we decided to conduct a second set of tests that involved testing the hypothesis ``If the cannon is mounted closer to the ground, then the experimental results will be closer to the expected results''. The equations we used involved treating the \ang{45} angle as a point of symmetry. The basis of our theory involved the equation below. $x(\theta)$ is the function that represents the landing point of the ball using the launch angle as input. 
+We were tasked to act as Renaissance physicists trying to come up with a theory to predict where a cannonball would land, with a steel ball as the cannonball and a steel ball launcher as the cannon. Our hypothesis tested the statement ``If a ball is shot at an angle, then the landing point of that ball would be the same if it were shot at its complementary angle''.  With our experiment set up, we began our first tests. During those, we decided to conduct a second set of tests that involved testing the hypothesis ``If the cannon is mounted closer to the ground, then the experimental results will be closer to the expected results''. The equations we used involved treating the \ang{45} angle as a point of symmetry \cite{tartaglia1537nova,galilei1638discorsi}. The basis of our theory involved the equation below. $x(\theta)$ is the function that represents the landing point of the ball using the launch angle as input. 
 \begin{equation}
 x(\theta) = x(\ang{90}-\theta), \ang{0} \leq \theta \leq \ang{90}
 \end{equation}
@@ -166,7 +166,7 @@ Finally, we put Galileo's law to the test, \ang{30} and \ang{60} are complementa
  
 \begin{figure}
 \begin{center}
-\includegraphics[width=0.5\columnwidth]{figures/Screenshot 2026-10-08 10.40.05 AM.png}
+\includegraphics[width=0.5\columnwidth]{figures/fig1/Screenshot 2026-10-08 10.40.05 AM.png}
 \end{center}
 \caption{Why does this figure have no caption?}
 \label{fig:results1}
@@ -174,131 +174,19 @@ Finally, we put Galileo's law to the test, \ang{30} and \ang{60} are complementa
 
 \begin{figure}
 \begin{center}
-\includegraphics[width=0.5\columnwidth]{figures/Screenshot 2026-10-08 10.13.05 AM.png}
+\includegraphics[width=0.5\columnwidth]{figures/fig2/Screenshot 2026-10-08 10.13.05 AM.png}
 \end{center}
 \caption{Why does this figure have no caption?}
 \label{fig:results2}
 \end{figure}
 
-\begin{table}
-\caption{Raw Data for \qty{0.77}{\meter}}
-\label{tab:results1}
-\begin{center}
-    \begin{tabular}{r|r|r|r}
-        \multicolumn{1}{l|}{Degree} &
-        \multicolumn{1}{l|}{Trial 1} &
-        \multicolumn{1}{l|}{Trial 2} &
-        \multicolumn{1}{l}{Trial 3} \\ \hline
-        0    & 1    & 1.03 & 1.04 \\ \hline
-        7.5  & 1.11 & 1.1  & 1.09 \\ \hline
-        15   & 1.16 & 1.15 & 1.12 \\ \hline
-        22.5 & 1.16 & 1.08 & 1.13 \\ \hline
-        30   & 1.2  & 1.16 & 1.17 \\ \hline
-        37.5 & 1.17 & 1.17 & 1.11 \\ \hline
-        45   & 1.05 & 1.02 & 1.01 \\ \hline
-        52.5 & 1    & 1.01 & 0.98 \\ \hline
-        60   & 0.96 & 0.95 & 1    \\ \hline
-        67.5 & 0.71 & 0.7  & 0.68 \\ \hline
-        75   & 0.51 & 0.48 & 0.44 \\ \hline
-        82.5 & 0.3  & 0.29 & 0.29 \\ \hline
-        90   & 0    & 0.01 & 0    \\ \hline
-    \end{tabular}
-\end{center}
-\end{table}
+\input{tables/tab1/tab1.tex} %tab:results1
 
-\begin{table}
-\caption{\qty{0.77}{\meter} calculations}
-\label{tab:results2}
-\begin{center}
-\begin{tabular}{rrrrrr}
-        \hline
-        \multicolumn{6}{c}{Drop Height of 0.77\,m} \\
-        \hline
-        \textbf{Degree} &
-        \shortstack{\textbf{Mean}\\\textbf{(m)}} &
-        \shortstack{\textbf{Variance}\\\textbf{(m$^2$)}} &
-        \textbf{Std Dev (m)} &
-        \shortstack{\textbf{Std Error}\\\textbf{(m)}} &
-        \shortstack{\textbf{\%}\\\textbf{Uncertainty}} \\
-        \hline
-        0    & 1.0233 & 0.000433 & 0.0208 & 0.012  & 2.03\%   \\
-        7.5  & 1.1    & 0.0001   & 0.01   & 0.0058 & 0.91\%   \\
-        15   & 1.1433 & 0.000433 & 0.0208 & 0.012  & 1.82\%   \\
-        22.5 & 1.1233 & 0.001633 & 0.0404 & 0.0233 & 3.60\%   \\
-        30   & 1.1767 & 0.000433 & 0.0208 & 0.012  & 1.77\%   \\
-        37.5 & 1.15   & 0.0012   & 0.0346 & 0.02   & 3.01\%   \\
-        45   & 1.0267 & 0.000433 & 0.0208 & 0.012  & 2.03\%   \\
-        52.5 & 0.9967 & 0.000233 & 0.0153 & 0.0088 & 1.53\%   \\
-        60   & 0.97   & 0.0007   & 0.0265 & 0.0153 & 2.73\%   \\
-        67.5 & 0.6967 & 0.000233 & 0.0153 & 0.0088 & 2.19\%   \\
-        75   & 0.4767 & 0.001233 & 0.0351 & 0.0203 & 7.37\%   \\
-        82.5 & 0.2933 & 0.000033 & 0.0058 & 0.0033 & 1.97\%   \\
-        90   & 0.0033 & 0.000033 & 0.0058 & 0.0033 & 173.21\% \\
-        \hline
-    \end{tabular}
-\end{center}
-\end{table}
+\input{tables/tab2/tab2.tex} %tab:results2
 
-\begin{table}
-    \caption{\qty{0.05}{\meter} raw data}
-    \label{tab:results3}
-\begin{center}
-    \begin{tabular}{|r|r|r|r|}
-        \hline
-        \multicolumn{1}{|l|}{Degree} &
-        \multicolumn{1}{l|}{Trial 1} &
-        \multicolumn{1}{l|}{Trial 2} &
-        \multicolumn{1}{l|}{Trial 3} \\ \hline
-        0    & 0.2  & 0.15 & 0.2  \\ \hline
-        7.5  & 0.39 & 0.41 & 0.4  \\ \hline
-        15   & 0.52 & 0.58 & 0.54 \\ \hline
-        22.5 & 0.57 & 0.58 & 0.59 \\ \hline
-        30   & 0.6  & 0.6  & 0.61 \\ \hline
-        37.5 & 0.6  & 0.65 & 0.62 \\ \hline
-        45   & 0.62 & 0.63 & 0.62 \\ \hline
-        52.5 & 0.53 & 0.51 & 0.55 \\ \hline
-        60   & 0.42 & 0.41 & 0.45 \\ \hline
-        67.5 & 0.37 & 0.38 & 0.36 \\ \hline
-        75   & 0.28 & 0.24 & 0.23 \\ \hline
-        82.5 & 0.12 & 0.11 & 0.12 \\ \hline
-        90   & 0    & 0    & 0    \\ \hline
-    \end{tabular}
-    \end{center}
-\end{table}
+\input{tables/tab3/tab3.tex} %tab:results3
 
-\begin{table}
-    \caption{\qty{0.05}{\meter} calculations}
-    \label{tab:results4}
-\begin{center}
-    \begin{tabular}{rrrrrr}
-        \hline
-        \multicolumn{6}{l}{Drop Height of 0.05 m} \\
-        \hline
-        \textbf{Degree} &
-        \shortstack{\textbf{Mean}\\\textbf{(m)}} &
-        \shortstack{\textbf{Variance}\\\textbf{(\(\mathrm{m}^2\))}} &
-        \textbf{Std Dev (m)} &
-        \shortstack{\textbf{Std Error}\\\textbf{(m)}} &
-        \shortstack{\textbf{\%}\\\textbf{Uncertainty}} \\
-        \hline
-        0    & 0.1833 & 0.000833 & 0.0289 & 0.0167 & 15.75\% \\
-        7.5  & 0.4    & 0.0001   & 0.01   & 0.0058 & 2.50\%  \\
-        15   & 0.5467 & 0.000933 & 0.0306 & 0.0176 & 5.59\%  \\
-        22.5 & 0.58   & 0.0001   & 0.01   & 0.0058 & 1.72\%  \\
-        30   & 0.6033 & 0.000033 & 0.0058 & 0.0033 & 0.96\%  \\
-        37.5 & 0.6233 & 0.000633 & 0.0252 & 0.0145 & 4.04\%  \\
-        45   & 0.6233 & 0.000033 & 0.0058 & 0.0033 & 0.93\%  \\
-        52.5 & 0.53   & 0.0004   & 0.02   & 0.0115 & 3.77\%  \\
-        60   & 0.4267 & 0.000433 & 0.0208 & 0.012  & 4.88\%  \\
-        67.5 & 0.37   & 0.0001   & 0.01   & 0.0058 & 2.70\%  \\
-        75   & 0.25   & 0.0007   & 0.0265 & 0.0153 & 10.58\% \\
-        82.5 & 0.1167 & 0.000033 & 0.0058 & 0.0033 & 4.95\%  \\
-        90   & 0      & 0        & 0      & 0      & 0.00\%  \\
-        \hline
-    \end{tabular}
-\end{center}
-\end{table}   
-
+\input{tables/tab4/tab4.tex} %tab:results4}
 
 
 
